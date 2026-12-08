@@ -1,0 +1,57 @@
+{
+  "domestic": {
+    "policy": "direct",
+    "sources": [
+      {
+        "file": "old-direct-plus",
+        "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Direct+.list"
+      },
+      {
+        "file": "old-direct",
+        "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Direct.list"
+      },
+      {
+        "file": "skk-domestic",
+        "url": "https://ruleset.skk.moe/List/non_ip/domestic.conf",
+        "domain_only": true
+      }
+    ]
+  },
+  "global": {
+    "policy": "全球加速",
+    "sources": [
+      {
+        "file": "old-proxy",
+        "url": "https://raw.githubusercontent.com/ConnersHua/RuleGo/master/Surge/Ruleset/Proxy.list"
+      },
+      {
+        "file": "dm-gfw",
+        "url": "https://raw.githubusercontent.com/dmulle12/Quantumult-X-Rules/release/ruleset/gfw.txt"
+      }
+    ]
+  },
+  "google-services": {
+    "policy": "Google 香港",
+    "sources": [
+      {
+        "file": "qx-google",
+        "url": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/ruleset/quantumultx/google.list",
+        "domain_only": true
+      }
+    ],
+    "exclude_suffixes": [
+      "appspot.com",
+      "cloudfunctions.net",
+      "firebaseapp.com",
+      "run.app",
+      "web.app"
+    ],
+    "add": [
+      "HOST,www.google.com",
+      "HOST,www.google.com.hk",
+      "HOST,mail.google.com",
+      "HOST,drive.google.com",
+      "HOST,maps.google.com"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "upstream": "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/quantumult-x/",
+  "review_source": "global",
+  "shared_hosts": [
+    "accounts.google.com",
+    "oauth2.googleapis.com",
+    "storage.googleapis.com",
+    "www.googleapis.com"
+  ],
+  "omit_rules": [
+    "HOST-SUFFIX,auth0.com",
+    "HOST-SUFFIX,stripe.com"
+  ],
+  "categories": {
+    "openai": {"policy": "OpenAI", "sources": ["openai"]},
+    "anthropic": {"policy": "Claude", "sources": ["anthropic"]},
+    "google-ai": {
+      "policy": "Google AI",
+      "sources": ["google-ai"],
+      "add": [
+        "HOST,daily-cloudcode-pa.sandbox.googleapis.com",
+        "HOST,antigravity-hub-auto-updater-974169037036.us-central1.run.app"
+      ]
+    },
+    "ai-other": {
+      "policy": "其他 AI",
+      "sources": [
+        "cursor", "copilot", "x-ai", "openrouter", "perplexity",
+        "mistral-ai", "huggingface", "groq", "together-ai", "deepinfra"
+      ]
+    }
+  }
+}
